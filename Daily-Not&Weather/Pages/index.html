@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../Styles/style.css" />
+    <title>Multi-API Dashboard</title>
+  </head>
+  <body>
+    <header class="head">
+      <div>
+        <p class="app-title">Daily Dashboard</p>
+        <p class="app-date" id="today-date"></p>
+        <p class="app-date" id="today-clock"></p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+        <img src="../Images/sun.png" alt="theme" id="theme-icon" />
+      </button>
+    </header>
+
+    <main>
+      <div id="main">
+        <section class="weather-card">
+          <h2>
+            <img id="weather-icon" src="" alt="weather icon" />
+            Hamburg
+          </h2>
+          <p id="temperature"></p>
+          <p id="weather-status"></p>
+        </section>
+
+        <section class="currency-card">
+          <h2>
+            <img
+              id="dollar-icon"
+              src="../Images/dollar-symbol.png"
+              alt="dollar-icon"
+            />
+            USD
+          </h2>
+          <p id="usd-rates"></p>
+          <p id="usd-growth"></p>
+        </section>
+      </div>
+
+      <section id="headline-news">
+        <div id="header-news">
+          <p>Top headline</p>
+          <button id="refresh-butt">
+            <img src="../Images/refresh.png" alt="refresh" id="refreshNewds" />
+          </button>
+        </div>
+        <ul id="list-news"></ul>
+      </section>
+      <section id="taskInput">
+        <input
+          type="text"
+          name=""
+          id="addTodos"
+          placeholder="Enter your today's job"
+        />
+        <button id="add-task">Add</button>
+      </section>
+      <section id="todayTask">
+        <div class="task-header">
+          <h4>Today's tasks</h4>
+          <p id="task-counter">0/0</p>
+        </div>
+
+        <div id="tasks-container"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
